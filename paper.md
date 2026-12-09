@@ -23,6 +23,10 @@ affiliations:
     ror: 02grkyz14
 date: 11 May 2026
 bibliography: paper.bib
+reviewers:
+  - github: gowthamkuntumalla
+    name: Gowtham Kuntumalla
+    orcid: 0000-0002-4976-4939
 ---
 
 # Summary
