@@ -27,6 +27,9 @@ reviewers:
   - github: gowthamkuntumalla
     name: Gowtham Kuntumalla
     orcid: 0000-0002-4976-4939
+  - github: hannahlanzrath
+    name: Hannah Lanzrath
+    orcid: 0000-0002-2675-9002
 ---
 
 # Summary
